@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delicious Bites Restaurant</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#fafafa;
+color:#333;
+}
+
+header{
+background:#8b0000;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+nav{
+background:#b22222;
+text-align:center;
+padding:12px;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+text-align:center;
+padding:60px 20px;
+background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover;
+color:white;
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:10px;
+}
+
+section{
+padding:50px 20px;
+text-align:center;
+}
+
+.menu{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+.menu-card{
+background:white;
+width:260px;
+border-radius:10px;
+box-shadow:0 5px 12px rgba(0,0,0,0.1);
+overflow:hidden;
+}
+
+.menu-card img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+.menu-card h3{
+margin:10px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:10px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+form{
+max-width:400px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+input, textarea{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+background:#8b0000;
+color:white;
+border:none;
+padding:10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+footer{
+background:#8b0000;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>🍽️ Delicious Bites</h1>
+<p>Fresh Food & Great Taste</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>Welcome to Delicious Bites</h2>
+<p>Enjoy the best meals made with fresh ingredients.</p>
+</section>
+
+<section id="about">
+<h2>About Our Restaurant</h2>
+<p>We serve delicious meals made with high-quality ingredients. Our chefs create amazing dishes to give you a memorable dining experience.</p>
+</section>
+
+<section id="menu">
+<h2>Our Popular Dishes</h2>
+
+<div class="menu">
+
+<div class="menu-card">
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+<h3>Pizza</h3>
+<p>$12</p>
+</div>
+
+<div class="menu-card">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<h3>Burger</h3>
+<p>$8</p>
+</div>
+
+<div class="menu-card">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+<h3>Salad</h3>
+<p>$7</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+<h2>Food Gallery</h2>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601">
+<img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+<img src="https://images.unsplash.com/photo-1600891963935-cb5f3cda7b8c">
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Reserve a Table</h2>
+
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<input type="date">
+<textarea placeholder="Message"></textarea>
+<button type="submit">Book Now</button>
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Delicious Bites Restaurant</p>
+</footer>
+
+</body>
+</html>
